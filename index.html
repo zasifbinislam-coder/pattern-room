@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-surface="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pattern Room — Threadbound Jersey Archive</title>
+<meta name="description" content="A sideways archive of match kits. Every jersey drawn twice: once as cloth, once as a construction plate with seams, dimensions and callouts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%90%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/atelier.css">
+</head>
+<body data-view="colour-front">
+
+<a class="skip" href="#deck">Skip to the plates</a>
+
+<!-- the archive itself: one long horizontal run -->
+<div class="deck" id="deck" tabindex="0" aria-label="Kit plate archive"></div>
+
+<!-- fixed drafting-table chrome -->
+<div class="chrome">
+
+  <header class="masthead">
+    <div class="mast-title">
+      <strong>The Pattern Room</strong>
+      <span class="u">Threadbound Archive · Vol. 01</span>
+    </div>
+    <div class="toggles">
+      <div class="seg" id="faceSeg" role="group" aria-label="Which side of the shirt">
+        <button type="button" data-face="front" aria-pressed="true">Front</button>
+        <button type="button" data-face="back" aria-pressed="false">Back</button>
+      </div>
+      <div class="seg" id="modeSeg" role="group" aria-label="Drawing mode">
+        <button type="button" data-mode="colour" aria-pressed="true">Cloth</button>
+        <button type="button" data-mode="tech" aria-pressed="false">Technical</button>
+      </div>
+      <div class="seg" id="surfaceSeg" role="group" aria-label="Paper stock">
+        <button type="button" data-surface="paper" aria-pressed="true">Paper</button>
+        <button type="button" data-surface="blueprint" aria-pressed="false">Blueprint</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="rail-l" aria-hidden="true">
+    <span>Threadbound — Season 2025 / 2026 — Drawn, not photographed</span>
+  </div>
+
+  <nav class="rail-r" id="tabs" aria-label="Filter by sport"></nav>
+
+  <footer class="ruler">
+    <p class="folio" id="folio"></p>
+    <div class="ticks" id="ticks" role="group" aria-label="Jump to plate"></div>
+    <div class="stepper">
+      <button id="prev" type="button" aria-label="Previous plate">&#8592;</button>
+      <button id="next" type="button" aria-label="Next plate">&#8594;</button>
+    </div>
+  </footer>
+
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/jersey.js"></script>
+<script src="assets/js/atelier.js"></script>
+</body>
+</html>

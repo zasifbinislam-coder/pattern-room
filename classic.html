@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THREADBOUND — Jersey Visual Book</title>
+<meta name="description" content="A visual book of match kits: football, cricket, basketball, cycling, esports and more. Every jersey drawn, not photographed.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%95%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip" href="#gallery">Skip to the kits</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <strong>THREADBOUND</strong>
+        <small>Jersey Visual Book · Vol. 01</small>
+      </span>
+    </a>
+    <nav class="topnav">
+      <a href="#gallery">Gallery</a>
+      <a href="#book">Lookbook</a>
+      <a href="#craft">Craft</a>
+      <button id="themeBtn" class="icon-btn" type="button" aria-label="Switch colour theme">
+        <span class="theme-dot"></span><span id="themeLabel">Dark</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ───────────────────────── hero ───────────────────────── -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Season 2025 / 2026 — twenty-four kits</p>
+        <h1>Every jersey<br><em>drawn</em>, not<br>photographed.</h1>
+        <p class="lede">
+          A visual book of match kits across eight sports. Turn the pages, flip a shirt
+          front-to-back, recolour it, and read what each one is actually made of.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">Browse the gallery</a>
+          <a class="btn btn-ghost" href="#book">Open the lookbook</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Kits</dt><dd id="statKits">24</dd></div>
+          <div><dt>Sports</dt><dd id="statSports">8</dd></div>
+          <div><dt>Clubs</dt><dd id="statClubs">14</dd></div>
+        </dl>
+      </div>
+      <div class="hero-art" id="heroArt" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── gallery ───────────────────────── -->
+  <section id="gallery" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Chapter One</p>
+          <h2>The Gallery</h2>
+        </div>
+        <p class="section-note">Hover a kit to see the back. Click for the full plate.</p>
+      </div>
+
+      <div class="controls">
+        <div class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+          <input id="search" type="search" placeholder="Search kit, club, sponsor or player…" aria-label="Search kits">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Filter by sport"></div>
+        <label class="sort">
+          <span>Sort</span>
+          <select id="sort" aria-label="Sort kits">
+            <option value="default">Book order</option>
+            <option value="az">Name A–Z</option>
+            <option value="club">Club</option>
+            <option value="price-asc">Price, low to high</option>
+            <option value="price-desc">Price, high to low</option>
+          </select>
+        </label>
+      </div>
+
+      <p class="result-line"><span id="resultCount">24</span> kits on the shelf</p>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>Nothing matches that. Try a club name, a sport, or a sponsor.</p>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── lookbook ───────────────────────── -->
+  <section id="book" class="section section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Chapter Two</p>
+          <h2>The Lookbook</h2>
+        </div>
+        <p class="section-note">One kit per spread. Use ← → or the page buttons.</p>
+      </div>
+
+      <div class="book" id="bookStage">
+        <button class="page-btn prev" id="bookPrev" type="button" aria-label="Previous kit">&#8249;</button>
+        <div class="spread" id="spread">
+          <div class="page page-left" id="pageLeft"></div>
+          <div class="page page-right" id="pageRight"></div>
+        </div>
+        <button class="page-btn next" id="bookNext" type="button" aria-label="Next kit">&#8250;</button>
+      </div>
+      <div class="book-foot">
+        <span id="bookFolio">Plate 01 / 24</span>
+        <div class="book-dots" id="bookDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── craft ───────────────────────── -->
+  <section id="craft" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Chapter Three</p>
+          <h2>The Craft</h2>
+        </div>
+      </div>
+      <div class="craft-grid">
+        <article class="craft-card">
+          <span class="craft-no">01</span>
+          <h3>Fabric</h3>
+          <p>Recycled poly knits at 130–150 gsm for pitch sports, combed cotton pique at 220 gsm for the long formats, reinforced twill at 280 gsm where the shirt gets grabbed.</p>
+        </article>
+        <article class="craft-card">
+          <span class="craft-no">02</span>
+          <h3>Cut</h3>
+          <p>Four blocks — Race, Slim, Athletic, Relaxed. Sleeve height and body length change together, so the number on the back stays square whichever block you pick.</p>
+        </article>
+        <article class="craft-card">
+          <span class="craft-no">03</span>
+          <h3>Colour</h3>
+          <p>Every kit carries a primary, a secondary and one accent. The accent only appears on trim and type, which is why the shirts read cleanly from the back row.</p>
+        </article>
+        <article class="craft-card">
+          <span class="craft-no">04</span>
+          <h3>Type</h3>
+          <p>Names arc on a fixed radius; numbers sit on a shared baseline at 168 units tall. Legibility at forty metres is the only brief that matters.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>THREADBOUND</strong>
+      <p>Jersey Visual Book, Volume One. Kits, clubs and sponsors are fictional — the tailoring notes are not.</p>
+    </div>
+    <p class="footer-meta">Drawn in SVG · No photographs used</p>
+  </div>
+</footer>
+
+<!-- ───────────────────────── detail plate ───────────────────────── -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-scrim" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-close" type="button" data-close aria-label="Close">&times;</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/jersey.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
